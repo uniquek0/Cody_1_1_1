@@ -144,11 +144,9 @@ API 모킹은 Chrome DevTools Local Overrides 등으로 수행할 수 있습니�
 
 촬영 후 다음 Markdown을 README에 추가합니다.
 
-```markdown
 <img width="1347" height="2168" alt="스크린샷 2026-12-26 230047" src="https://github.com/user-attachments/assets/7fabb5fa-ef1e-44c1-87cf-2404e80566ec" />
 <img width="1292" height="2101" alt="스크린샷 2026-12-26 230056" src="https://github.com/user-attachments/assets/ed9e2a45-9824-466f-a430-2a7be8ec60e3" />
 <img width="1962" height="1296" alt="스크린샷 2026-12-26 230404" src="https://github.com/user-attachments/assets/a7ec15bd-f3b9-4099-851b-931346a8d893" />
-```
 
 ## 제출 정보
 
