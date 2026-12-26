@@ -141,8 +141,8 @@ API 모킹은 Chrome DevTools Local Overrides 등으로 수행할 수 있습니�
 
 아래 파일은 모바일에서 촬영한 것입니다.
 
-<img width="540" height="1170" alt="KakaoTalk_261226_230543_11" src="https://github.com/user-attachments/assets/f39b2464-ab1c-4570-82a3-160cb5564d29" />
-<img width="540" height="1170" alt="KakaoTalk_261226_230543_01" src="https://github.com/user-attachments/assets/62132dad-13ea-46c6-9a99-9c073ae675e8" />
+<img width="500" height="1070" alt="KakaoTalk_261226_230543_11" src="https://github.com/user-attachments/assets/f39b2464-ab1c-4570-82a3-160cb5564d29" />
+<img width="500" height="1070" alt="KakaoTalk_261226_230543_01" src="https://github.com/user-attachments/assets/62132dad-13ea-46c6-9a99-9c073ae675e8" />
 
 
 ## 제출 정보
