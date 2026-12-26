@@ -147,5 +147,7 @@ API 모킹은 Chrome DevTools Local Overrides 등으로 수행할 수 있습니�
 ## 제출 정보
 
 - 저장소 예정 URL: https://github.com/uniquek0/Cody_1_1_1
-- 배포 예정 URL: https://uniquek0.github.io/Cody_1_1_1
+- 배포 URL: https://uniquek0.github.io/Cody_1_1_1
 - 작성자: 김유일 (Yuil Kim)
+
+
