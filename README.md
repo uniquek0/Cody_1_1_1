@@ -135,18 +135,14 @@ API 모킹은 Chrome DevTools Local Overrides 등으로 수행할 수 있습니�
 ## 제출용 스크린샷
 
 아래 파일은 실제 배포 후 Chrome에서 촬영한 것입니다.
+<img width="500" height="750" alt="스크린샷 2026-12-26 230047" src="https://github.com/user-attachments/assets/7fabb5fa-ef1e-44c1-87cf-2404e80566ec" />
+<img width="500" height="750" alt="스크린샷 2026-12-26 230056" src="https://github.com/user-attachments/assets/ed9e2a45-9824-466f-a430-2a7be8ec60e3" />
+<img width="500" height="750" alt="스크린샷 2026-12-26 230404" src="https://github.com/user-attachments/assets/a7ec15bd-f3b9-4099-851b-931346a8d893" />
 
-| 파일 경로 | 촬영 조건 |
-|---|---|
-| screenshots/desktop.png | 1440px 데스크톱, 라이트 모드 |
-| screenshots/mobile.png | 375px 모바일, 햄버거 메뉴 확인 |
-| screenshots/dark.png | 다크 모드, 프로젝트 카드 포함 |
+아래 파일은 모바일에서 촬영한 것입니다.
+<img width="540" height="1170" alt="KakaoTalk_261226_230543_11" src="https://github.com/user-attachments/assets/f39b2464-ab1c-4570-82a3-160cb5564d29" />
+<img width="540" height="1170" alt="KakaoTalk_261226_230543_01" src="https://github.com/user-attachments/assets/62132dad-13ea-46c6-9a99-9c073ae675e8" />
 
-촬영 후 다음 Markdown을 README에 추가합니다.
-
-<img width="1347" height="2168" alt="스크린샷 2026-12-26 230047" src="https://github.com/user-attachments/assets/7fabb5fa-ef1e-44c1-87cf-2404e80566ec" />
-<img width="1292" height="2101" alt="스크린샷 2026-12-26 230056" src="https://github.com/user-attachments/assets/ed9e2a45-9824-466f-a430-2a7be8ec60e3" />
-<img width="1962" height="1296" alt="스크린샷 2026-12-26 230404" src="https://github.com/user-attachments/assets/a7ec15bd-f3b9-4099-851b-931346a8d893" />
 
 ## 제출 정보
 
