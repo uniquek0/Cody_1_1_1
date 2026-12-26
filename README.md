@@ -3,8 +3,7 @@
 김유일의 개인 포트폴리오 웹사이트입니다. KAIST 수리과학 및 전기전자공학 배경, 연구 관심 분야, 기술 스택, GitHub 공개 프로젝트를 소개합니다. 외부 프레임워크 없이 이벤트 → 상태 → 렌더링 흐름을 구현하는 것이 핵심 목표입니다.
 
 - GitHub 계정: https://github.com/uniquek0
-- 저장소 이름 제안: `personal-portfolio`
-- 배포 예정 URL: https://uniquek0.github.io/personal-portfolio/ (아직 배포하지 않음)
+- 배포 URL: https://uniquek0.github.io/Cody_1_1_1/ 
 
 ## 기술 및 구조
 
